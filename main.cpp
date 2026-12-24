@@ -4,13 +4,14 @@
 #include <map>
 #include <sstream>
 #include <string>
+#include <vector>
 
 using std::map, std::string;
 
 
 int main() {
     const string punct = ".,!?;:/-&\"'()[]{}–";
-    map<string, int> zodynas;
+    map<string, std::vector<int>> zodynas;
     std::ifstream text_file("text.txt");
     if (!text_file.is_open()) {
         std::cerr << "Error opening the file!\n";
@@ -18,6 +19,7 @@ int main() {
     }
 
     string line;
+    int i = 0;
     while (std::getline(text_file, line)) {
         std::stringstream ss(line);
         string word;
@@ -30,17 +32,23 @@ int main() {
             }
             if (!word.empty()) {
                 if (zodynas.find(word) == zodynas.end()) {
-                    zodynas[word] = 1;
+                    zodynas[word] = {1};
                 } else {
-                    zodynas[word]++;
+                    zodynas[word][0]++;
                 }
+                zodynas[word].push_back(i);
             }
         }
+        i++;
     }
     for (auto x: zodynas) {
-        if (x.second > 1) {
-            std::cout << x.first << " " << x.second
-            << std::endl;
+        if (x.second[0] > 1) {
+            std::cout << x.first << " seen " << x.second[0]
+            << " times. Seen in lines ";
+            for (int j = 1; j < x.second.size(); j++) {
+                std::cout << x.second[j] << " ";
+            }
+            std::cout << std::endl;
         }
     }
 }
