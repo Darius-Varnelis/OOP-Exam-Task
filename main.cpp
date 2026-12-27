@@ -1,18 +1,20 @@
-#include <cctype>
 #include <fstream>
 #include <iostream>
 #include <map>
 #include <sstream>
 #include <string>
 #include <vector>
+#include "utils.h"
 
 using std::map, std::string;
 
 
+
 int main() {
-    const string punct = ".,!?;:/-&\"'()[]{}–";
+
     map<string, std::vector<int>> zodynas;
-    std::ifstream text_file("text.txt");
+    std::ifstream text_file("../text.txt");
+    std::ofstream url_file("../url.txt");
     if (!text_file.is_open()) {
         std::cerr << "Error opening the file!\n";
         return 1;
@@ -24,12 +26,7 @@ int main() {
         std::stringstream ss(line);
         string word;
         while (ss >> word) {
-            while (!word.empty() && punct.find(word.back()) != string::npos) {
-                word.pop_back();
-            }
-            while (!word.empty() && punct.find(word.front()) != string::npos) {
-                word.erase(0,1);
-            }
+            word = clean_word(word);
             if (!word.empty()) {
                 if (zodynas.find(word) == zodynas.end()) {
                     zodynas[word] = {1};
@@ -37,6 +34,10 @@ int main() {
                     zodynas[word][0]++;
                 }
                 zodynas[word].push_back(i);
+                if (is_url(word)) {
+                    url_file << word << std::endl;
+                }
+
             }
         }
         i++;
@@ -51,4 +52,5 @@ int main() {
             std::cout << std::endl;
         }
     }
+
 }
