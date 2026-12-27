@@ -4,7 +4,6 @@
 #include <set>
 #include <sstream>
 #include <string>
-#include <vector>
 #include "utils.h"
 
 using std::map, std::string;
@@ -23,18 +22,14 @@ int main() {
     }
 
     string line;
-    int i = 0;
+    int i = 1;
     while (std::getline(text_file, line)) {
         std::stringstream ss(line);
         string word;
         while (ss >> word) {
             word = clean_word(word);
             if (!word.empty()) {
-                if (zodynas.find(word) == zodynas.end()) {
-                    zodynas[word] = {1};
-                } else {
-                    zodynas[word].count++;
-                }
+                zodynas[word].count++;
                 zodynas[word].lines.insert(i);
                 if (is_url(word)) {
                     url_file << word << "\n";
