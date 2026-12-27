@@ -9,6 +9,7 @@
 #include <string>
 #include <unordered_set>
 #include<fstream>
+#include <cctype>
 using std::string;
 
 std::unordered_set<std::string> load_tlds(const std::string& filename) {
@@ -57,7 +58,7 @@ bool is_url(const std::string& word) {
 
 
 string clean_word(std::string& word) {
-    const std::string punct = ".,!?;:/-&\"'()[]{}–";
+    const std::string punct = ".,!?;:/-&\"'()[]{}";
     while (!word.empty() && punct.find(word.back()) != string::npos) {
         word.pop_back();
     }
