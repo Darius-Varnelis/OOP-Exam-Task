@@ -10,6 +10,8 @@
 #include <unordered_set>
 #include<fstream>
 #include <cctype>
+#include <iomanip>
+#include <map>
 using std::string;
 
 std::unordered_set<std::string> load_tlds(const std::string& filename) {
@@ -58,12 +60,43 @@ bool is_url(const std::string& word) {
 
 
 string clean_word(std::string& word) {
-    const std::string punct = ".,!?;:/-&\"'()[]{}";
+    const std::string punct = ".,!?;:/-&\"'()[]{}#";
     while (!word.empty() && punct.find(word.back()) != string::npos) {
         word.pop_back();
     }
     while (!word.empty() && punct.find(word.front()) != string::npos) {
         word.erase(0,1);
     }
+    std::transform(word.begin(), word.end(), word.begin(),
+                       [](unsigned char c) { return std::tolower(c); });
     return word;
+}
+void print_table(const std::string& filename, const std::map<std::string, WordInfo>& zodynas) {
+    std::ofstream out(filename);
+    if (!out) {
+        std::cerr << "Error: Could not open " << filename << " for writing.\n";
+        return;
+    }
+
+    out << std::left
+        << std::setw(25) << "Word"
+        << std::setw(10) << "Count"
+        << "Lines\n";
+    out << std::string(60, '-') << '\n';
+
+    for (const auto& [word, info] : zodynas) {
+        if (info.count > 1) {
+            out << std::left
+                << std::setw(25) << word
+                << std::setw(10) << info.count;
+
+            bool first = true;
+            for (int line : info.lines) {
+                if (!first) out << ", ";
+                out << line;
+                first = false;
+            }
+            out << '\n';
+        }
+    }
 }

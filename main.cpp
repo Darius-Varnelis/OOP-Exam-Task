@@ -1,6 +1,7 @@
 #include <fstream>
 #include <iostream>
 #include <map>
+#include <set>
 #include <sstream>
 #include <string>
 #include <vector>
@@ -12,7 +13,8 @@ using std::map, std::string;
 
 int main() {
 
-    map<string, std::vector<int>> zodynas;
+
+    std::map<std::string, WordInfo> zodynas;
     std::ifstream text_file("../text.txt");
     std::ofstream url_file("../url.txt");
     if (!text_file.is_open()) {
@@ -31,26 +33,17 @@ int main() {
                 if (zodynas.find(word) == zodynas.end()) {
                     zodynas[word] = {1};
                 } else {
-                    zodynas[word][0]++;
+                    zodynas[word].count++;
                 }
-                zodynas[word].push_back(i);
+                zodynas[word].lines.insert(i);
                 if (is_url(word)) {
-                    url_file << word << std::endl;
+                    url_file << word << "\n";
                 }
 
             }
         }
         i++;
     }
-    for (auto x: zodynas) {
-        if (x.second[0] > 1) {
-            std::cout << x.first << " seen " << x.second[0]
-            << " times. Seen in lines ";
-            for (int j = 1; j < x.second.size(); j++) {
-                std::cout << x.second[j] << " ";
-            }
-            std::cout << std::endl;
-        }
-    }
+    print_table("../result.txt", zodynas);
 
 }

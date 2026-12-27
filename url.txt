@@ -11,7 +11,7 @@ stroustrup.com
 herbsutter.com
 isocpp.org
 isocpp.org
-TIOBE.com
+tiobe.com
 channel9.msdn.com
 isocpp.org
 eel.is
@@ -21,7 +21,7 @@ stepanovpapers.com
 isocpp.github.io
 isocpp.github.io
 isocpp.org
-Clang.llvm.org
+clang.llvm.org
 gcc.gnu.org
 cppreference.com
 cppreference.com
