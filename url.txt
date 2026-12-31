@@ -16,12 +16,14 @@ lnk.example.com/b9
 http://example.net/bl5
 https://forestry-atlas.example.com/species-database/temperate-zones/flood-tolerant-canopy-trees/taxonomic-profiles/betula-nigra-river-birch?soil=clay-loam&ph_min=5.0&ph_max=6.8#root-depth
 example.com/tr6
+archive.example.org/municipal-engineering/historical-surveys/1950-1989/underground-culvert-replacement-blueprints/index.html?folio=1974-b&sheet=18&scale=1-500
 https://t.example.net/c8
 https://gis-portal.example.com/layers/stormwater/v4/catchments/map?basin=north-valley&year=2025&resolution=high&format=geojson&include_sensors=true#section-4-infiltration
 http://legacy-records.example.net/environmental-impact/archived-filings/1998/subsurface-drainage-district-four/appendix-d-soil-permeability-logs.txt?encoding=utf-8&raw=true
 https://example.org/dl4
 https://go.example.com/wp2
 https://monitoring.example.org:8443/api/v2/telemetry/watersheds/eastern-estuary/combined-sewer-overflows?from=2026-01-01t00:00:00z&to=2026-11-30t23:59:59z&sort=desc&limit=500
+sensor-docs.example.org/hardware/ultrasonic-depth-transducers/deployment-guides/cold-weather-enclosures-and-anti-icing-procedures?model=udt-400&firmware=v4.12.0#calibration
 http://ftp-mirror.example.net:8080/public/hydrological-models/open-source/swmm-input-templates/regional-calibration-benchmarks/subcatchment-runoff-coefficients-set-a.zip
 https://research.example.net/open-data/series/bioretention-cell-longevity/datasets/2018-through-2026/raw-telemetry?station_id=br-04492&interval=15m&unit=metric&filter=peak_flow
 s.example.net/m9
@@ -32,6 +34,7 @@ https://finance.example.net/municipal-bonds/green-issuances/annual-disclosures/2
 planning-board.example.net/zoning-codes/environmental-overlays/impervious-surface-caps/commercial-districts/calculation-worksheets-and-exemptions?version=2026-rev2&format=html#credits
 https://community-portal.example.org/participatory-budgeting/proposals/district-07/rain-garden-bioswale-network-phase-three/public-comments?status=approved&order=chronological&page=3
 https://catalog.example.net/repository/documents/technical-reports/stormwater%20management%20guidelines%20for%20cold%20climates%20%28updated%20edition%29.pdf?download=1&token=ex9a8b7c6d5e
+education.example.com/curriculum-modules/secondary-science/urban-watersheds/field-experiments/build-a-scaled-infiltration-trench-teacher-guide.pdf?grade=9-12&printable=yes
 example.com/eq3
 https://example.com/fx9
 go.example.org/8p

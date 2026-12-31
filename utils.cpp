@@ -39,20 +39,18 @@ std::unordered_set<std::string> load_tlds(const std::string& filename) {
 
 bool is_url(const std::string& word) {
     if (word.rfind("http://", 0) == 0 ||
-        word.rfind("https://", 0) == 0 ||
-        word.rfind("www.", 0) == 0) {
+        word.rfind("https://", 0) == 0) {
         return true;
-        }
+    }
 
     static const std::unordered_set<std::string> tlds = load_tlds("../iana_tld_list.txt");
 
-    size_t dot_pos = word.find_last_of('.');
-    if (dot_pos != std::string::npos && dot_pos > 0 && dot_pos < word.size() - 1) {
-        std::string tld = word.substr(dot_pos + 1);
-        size_t slash_pos = tld.find('/');
-        if (slash_pos != std::string::npos) {
-            tld = tld.substr(0, slash_pos);
-        }
+    size_t host_end = word.find_first_of("/:?#");
+    std::string host = (host_end != std::string::npos) ? word.substr(0, host_end) : word;
+
+    size_t dot_pos = host.find_last_of('.');
+    if (dot_pos != std::string::npos && dot_pos > 0 && dot_pos < host.size() - 1) {
+        std::string tld = host.substr(dot_pos + 1);
         return tlds.count(tld) > 0;
     }
     return false;
