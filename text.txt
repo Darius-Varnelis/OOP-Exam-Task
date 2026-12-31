@@ -1,416 +1,72 @@
+For more than a century, modern urban engineering treated rainwater as an inconvenience to be evicted from the landscape as quickly as possible. Streets were crowned to shed water toward concrete gutters, gutters spilled into grated catch basins, catch basins fed buried brick or concrete tunnels, and those tunnels rushed runoff downstream into the nearest river, lake, or estuary. In an era of expanding suburbs, post-war asphalt paving, and steady historical rainfall patterns, that approach seemed clean, legible, and reassuringly final. Engineers built pipes out of sight, citizens walked dry sidewalks after a summer shower, and city budgets largely assumed that underground concrete would remain reliable for decades with minimal daily attention. Readers who want a quick overview of that historical shift can glance at https://example.com or skim the condensed timeline posted at example.org/sc1 before diving deeper into the engineering trade-offs.
 
-WikipediaThe Free Encyclopedia
-Search Wikipedia
-Search
-Donate
-Create account
-Log in
-Contents hide
-(Top)
-History
+Today, that fast-drain philosophy is colliding with two relentless forces: denser impervious surfaces and more volatile precipitation. Cloudbursts that drop a month's worth of rain in a single evening overwhelm pipe diameters calculated from mid-twentieth-century weather records. At the same time, long stretches of dry heat bake those same sealed neighborhoods, turning asphalt boulevards into heat islands and depriving urban trees of deep soil moisture. Out of that tension emerged the sponge city concept—a design framework that asks municipalities to slow, spread, sink, filter, and store stormwater across thousands of decentralized pockets rather than sending every drop into a single trunk sewer. Full model ordinance language illustrating how cities codify these priorities can be reviewed at https://municipal-planning.example.org/departments/climate-resilience/master-plans/adopted-ordinances/2024-green-corridor-amendment?chapter=12&appendix=C&lang=en-US#table-12-3 while introductory civic primers are commonly hosted on plain brochure domains like www.example.com for easy printing on public flyers and transit posters.
 
-Etymology
-Philosophy
-Standardization
-Language
-Standard library
-C++ Core Guidelines
-Compatibility
+What makes the sponge city compelling is not nostalgia for rural meadows, nor is it a rejection of concrete pipes altogether. Even the greenest metropolitan core still needs engineered storm drains, lift stations, and structural floodgates for extreme storms that exceed local soil capacity. Instead, distributed green and blue infrastructure works as a resilient shock absorber layered across roofs, alleys, plazas, parking lots, and parklands. When light and moderate rains fall—which typically account for the vast majority of annual precipitation events in temperate regions—living ground captures and filters the runoff on site. During rare, intense cloudbursts, those same features shave down the peak surge entering conventional pipes, buying crucial time and capacity before basements flood or riverbanks breach.
 
-With C
-Inline assembly
-Variations across compilers
-Interoperability between C++ and Assembly
-See also
-Notes
-References
-Further reading
-External links
-C++
+The Anatomy of Imperviousness and Urban Hydrology
+To understand why modern streets flood so easily, it helps to picture the hydrological life of an undisturbed forest floor. When rain strikes a wooded hillside, the tree canopy intercepts a substantial fraction of the drops, slowing their momentum and allowing part of the moisture to evaporate directly back into the air. Water that reaches the ground meets a loose mat of leaf litter, fungi, fine roots, and humus that acts like a woven cushion. Rather than racing downhill, rainfall percolates gradually into porous soil horizons, where microbial communities neutralize nutrients and trace contaminants. Much of that moisture is eventually drawn up by plants and released through transpiration, while the remainder trickles downward to recharge shallow aquifers that keep streams flowing gently during dry summer weeks.
 
-Article
-Talk
-Read
-View source
-View history
+Urban development flips almost every variable in that equation. When contractors strip away topsoil, regrade a parcel with heavy machinery, and cap it with roofs, asphalt, and compacted gravel, infiltration drops precipitously while surface runoff surges. Even manicured turf lawns overlying compacted construction subsoil often shed water almost as rapidly as hard pavement during heavy downpours. Because rainwater no longer lingers on the surface, peak discharge reaches local waterways far faster and with far greater erosive force than it would under natural cover. The sharper pulse carves steep vertical banks along urban creeks, strips gravel beds needed by aquatic insects and fish, and strands sediment downstream where harbors and navigation channels require costly dredging. Detailed comparative benchmarks examining runoff reduction across surface materials appear in sample technical reports such as https://hydrology-archive.example.org/publications/2026/urban-drainage/permeable-pavement-retention-metrics-comparative-study.pdf and short field-reference sheets are often linked through http://example.org/ff2 on clipboard checklists.
 
-Appearance hide
-Text
+Volume is only half the story; water quality suffers just as sharply from urban surfaces. Ecologists pay close attention to a phenomenon known as the first flush, generally defined as the initial wave of runoff at the beginning of a storm after a dry spell. During dry days, roadways accumulate brake pad dust, microplastics shed from tires, dripping motor oil, pet waste, atmospheric deposition, de-icing salts left behind from winter maintenance, and excess fertilizer blown from adjacent lawns. The first burst of rain sweeps this concentrated mixture across slick asphalt directly into storm drains. In cities built with combined sewer systems—where sanitary sewage from homes and stormwater from streets share a single underground pipe—a heavy storm pushes the combined volume past the capacity of the downstream treatment plant. To prevent sewage from backing up into residential basements, overflow gates release a diluted blend of stormwater and untreated wastewater directly into rivers or coastal bays.
 
-Small
+Thermal shock compounds those chemical pressures. On a bright July afternoon, dark asphalt exposed to direct sunlight can warm rapidly, heating the thin film of summer thunderstorm water that glides across it. When that warmed runoff rushes straight through smooth concrete channels into a shaded suburban stream, ambient water temperatures can spike within minutes. Because warmer water holds less dissolved oxygen, cold-water fish and sensitive macroinvertebrates endure acute physiological stress even in creeks that appear visually clear. Real-time monitoring feeds designed to track both discharge velocity and water temperature frequently expose raw JSON or CSV streams via lengthy endpoints like data-exchange.example.com/feeds/real-time/stream-gauges/urban-tributaries/mill-creek/discharge-cubic-meters-per-second?window=72h&aggregation=rolling-mean&missing=interpolate while public advisory boards publish quick alert redirects at example.net/q4 whenever overflow thresholds are approached.
 
-Standard
+Surface Interventions: Permeable Pavements, Bioswales, and Rain Gardens
+The most visible tools in the sponge city kit sit right underfoot along sidewalks, parking lots, and neighborhood side streets. Permeable pavements look surprisingly familiar at a glance, yet their internal cross-sections work completely differently from conventional blacktop or concrete. Permeable asphalt and porous concrete omit most of the fine sand particles found in standard mixes, leaving an interconnected skeleton of microscopic air voids that let rain slip straight through the wearing course. Interlocking permeable pavers take another route: dense clay or concrete bricks fit together with spacers along their edges, creating narrow joints filled with crushed angular stone. Rainwater drains between the blocks rather than pooling across their faces.
 
-Large
-Width
+Crucially, the surface layer is merely the doorway; the real storage tank lies hidden beneath it. Engineers excavate below the wearing course and install an open-graded aggregate sub-base composed of washed, uniform crushed stone with roughly thirty to forty percent void space between the rocks. That stone reservoir holds incoming rainwater temporarily while it percolates gradually into the native subsoil beneath, or drains sideways through perforated underdrains when clay soils refuse to absorb water quickly. Because air and water circulate differently through open-graded beds, permeable pavements also exhibit distinct winter behavior in cold climates: meltwater often slips into the stone layer rather than refreezing into black ice on top, though crews must refrain from spreading fine traction sand that would clog the surface pores. Maintenance supervisors inspecting modular stone beds frequently pull installation specs from https://standards.example.com/engineering/civil/blue-green-infrastructure/specifications/modular-detention-vaults-version-3-2-revision-4.html?view=full&print=0&section=structural-load and save mobile lookup cards at https://s.example.org/pv8 for rapid scanning on job sites.
 
-Standard
+Where continuous foot traffic or heavy axle loads make full-width permeable paving impractical, cities turn to vegetated ribbons known as bioswales. Unlike an ordinary turf drainage ditch meant simply to whisk water to a storm grate, a bioswale is an engineered linear garden. Positioned along curb extensions, parking lot islands, and boulevard medians, it captures sheet flow through small notched openings called curb cuts. Inside the swale, water slows against low rock check dams and spreads across a bed of custom-blended bioretention soil—typically a carefully proportioned mix of washed sand, compost, and native topsoil designed to filter fine particles and bind heavy metals without becoming waterlogged. Deep-rooted perennials, sedges, and rushes tolerate alternating extremes of sudden inundation and midsummer baking, keeping the soil surface open as roots expand, decay, and leave vertical pathways for future storms.
 
-Wide
-Color
+Smaller in footprint and often deployed at the scale of a single house, courtyard, or library lot, rain gardens operate on the same ecological principles without requiring municipal roadwork. A rain garden is essentially a shallow, gently sculpted saucer positioned downslope of a roof downspout or driveway edge. Rather than keeping standing water like a decorative koi pond, a well-sized rain garden empties within twenty-four to forty-eight hours after rain stops—fast enough to interrupt the life cycle of mosquitoes while giving hardy native plants a deep drink. Pretreatment zones lined with river stone catch coarse mulch, twigs, and asphalt grit right where fast water enters the basin, preventing erosion and concentrating future hand-shoveling in one accessible corner. Horticulturalists selecting regional seed mixes for dry-to-wet basins often consult expansive online compendia such as www.example.com/resources/urban-ecology/meadow-restoration/seed-mixes/regional-pollinator-blends-northern-hemisphere-complete-manual?season=autumn&altitude=lowland#germination-rates while homeowner workshops distribute laminated handouts displaying the short link go.example.net/r7 so neighbors can look up local downspout-disconnection guidelines without typing a paragraph of text.
 
-Automatic
+Going Vertical: Green Roofs, Blue Roofs, and Facade Ecosystems
+In dense urban centers, land at ground level is fiercely contested by transit lanes, utilities, loading docks, housing, and retail storefronts. Every square meter carved out for a park competes directly against other urgent civic priorities. Looking upward, however, reveals a vast reserve of underutilized flat real estate: warehouse tops, apartment buildings, hospitals, shopping centers, and parking garages. Across many older downtowns, rooftops alone account for a substantial share of total impervious area. Transforming even a portion of those bare tar-and-gravel expanses into living surfaces relieves pressure on street-level drains without displacing a single sidewalk or dwelling unit.
 
-Light
+Green roofs fall into two broad categories based on soil depth, structural load, and intended use. Extensive green roofs carry a shallow layer of lightweight growing medium—often around eight to fifteen centimeters deep—planted primarily with drought-hardy succulents such as stonecrop, hardy mosses, and alpine grasses. Because they remain light when saturated, extensive assemblies can frequently be retrofitted onto existing commercial structures that lack heavy reinforced beams, and once established they generally require only seasonal weeding and drain checks. Intensive green roofs resemble full rooftop gardens or parks, with deeper substrates ranging from thirty centimeters to over a meter thick. They can support flowering perennials, woody shrubs, vegetable beds, curved walking paths, and even small shade trees, though they demand substantial structural capacity during initial design along with regular irrigation, pruning, and horticultural care.
 
-Dark
-Page semi-protected
-From Wikipedia, the free encyclopedia
-"cxx" and ".cxx" redirect here. For other uses, see CXX.
-C++
+Beneath the foliage sits a disciplined stack of engineered membranes. Starting from the concrete or steel roof deck upward, contractors lay down a durable waterproofing membrane, a synthetic root barrier to prevent inquisitive fibers from wedging into seams, a rigid dimpled drainage mat capable of holding modest reserves while shedding surplus flow, and a fine geotextile filter fabric that keeps loose soil particles out of the drainage channels. Only then do crews blow or crane in engineered substrate blended from porous volcanic stone, expanded shale, and measured organic matter rather than ordinary garden dirt, which turns heavy and compacts quickly when exposed to wind and rain. A rigorous seasonal inspection protocol addressing seam integrity, gravel ballast margins, and clogged roof scuppers is typified by documentation such as http://handbook.example.org/maintenance-manuals/operations/green-roof-substrate-inspection-and-membrane-testing-protocols-edition-two?section=5-4-2&checklist=seasonal and mirrored in condensed field cards found at https://example.org/gr3 for building engineers working in bright glare.
 
-Logo endorsed by the C++ standards committee
-Paradigms	Multi-paradigm: procedural, imperative, functional, object-oriented, generic, modular, reflective[1], Design by contract
-Family	C
-Designed by	Bjarne Stroustrup
-Developer	ISO/IEC JTC 1 (Joint Technical Committee 1) / SC 22 (Subcommittee 22) / WG 21 (Working Group 21)
-First appeared	1985; 41 years ago
-Stable release
-C++23 (ISO/IEC 14882:2024) / 19 October 2024; 2 years ago
-Preview release
-C++26 (N5032)[2] / 15 December 2025; 12 months ago
-Typing discipline	Static, strong, nominative, partially inferred
-OS	Cross-platform
-Filename extensions	.C, .cc, .cpp, .cxx, .c++, .h, .H, .hh, .hpp, .hxx, .h++ .cppm, .ixx[3]
-Website	isocpp.org
-Major implementations
-GCC, LLVM Clang, Microsoft Visual C++, Embarcadero C++Builder, Intel C++ Compiler, IBM XL C++, EDG
-Influenced by
-Ada, ALGOL 68,[4] BCPL,[5] C[a], CLU,[4] F#,[6][b] ML, Mesa,[4] Modula-2,[4] Simula, Smalltalk[4]
-Influenced
-Ada 95, C#,[7] C99, Carbon, Chapel,[8] Clojure,[9] D, Java,[10] JS++,[11] Lua,[12] Nim,[13] Objective-C++, Perl, PHP, Python,[14] Rust[15]
-Wikibooks logo C++ Programming at Wikibooks
-This article is part of a series on the
-C++ programming language
-The logo of the C++ programming language
-C++ libraries
-C++ numerical libraries
-C++ IDEs
-C++ compilers
-C++ tools
-See also
-icon Computer programming portalC++ programming (Wikibooks)
-vte
-C++[c] is a high-level, general-purpose programming language created by Danish computer scientist Bjarne Stroustrup. First released in 1985 as an extension of the C programming language, adding object-oriented (OOP) functionality and later expanding significantly with the addition of functional programming features. It supports low-level memory manipulation for systems like microcomputers and has been used for the creation and maintenance of Microsoft Windows. C++ has also added support for generic programming through the use of templates. It is usually implemented as a compiled language, and many vendors provide C++ compilers, including the Free Software Foundation, LLVM, Microsoft, Intel, Embarcadero, Oracle, and IBM.[17]
+Alongside vegetated roofs, structural engineers increasingly deploy blue roofs and hybrid blue-green systems. A blue roof does not rely on soil to absorb rainfall; instead, it converts a flat roof deck into a shallow temporary reservoir equipped with specialized flow-restricting outlets or stepped weirs. During an intense storm, water ponds safely to a controlled design depth across the waterproofed membrane and trickles slowly into the building's internal downspouts over twelve to twenty-four hours—long after the peak flood wave has cleared the street sewers. Combining a blue retention tray beneath an extensive green sedum layer yields a hybrid roof that stores dramatically more water than soil alone while giving rooftop plants a passive capillary supply during dry weeks.
 
-C++ was designed with systems programming and embedded, resource-constrained software and large systems in mind, with performance, efficiency, and flexibility of use as its design highlights.[18] C++ has also been found useful in many other contexts, with key strengths being software infrastructure and resource-constrained applications,[18] including desktop applications, video games, servers (e.g., e-commerce, web search, or databases), and performance-critical applications (e.g., telephone switches or space probes).[19]
+The side effects of rooftop ecosystems often justify their upfront installation cost even before stormwater savings are counted. Bare dark roofing surfaces bake under summer sun, cycling rapidly between scorching daytime peaks and cooler nights; that relentless expansion and contraction degrades waterproofing layers over time. Shielded under soil and foliage, a roof membrane experiences far gentler temperature swings, often doubling its effective service life compared with an exposed roof. Vegetation also shades top-floor apartments, reduces peak cooling loads, dampens low-frequency aircraft and traffic noise, and forms elevated ecological stepping stones for urban bees, beetles, and migrating songbirds. Developers comparing structural payback models frequently bookmark short explainer decks at lnk.example.com/b9 or skim municipal zoning bonus summaries posted at http://example.net/bl5 prior to submitting building permit packages.
 
-C++ is standardized by the International Organization for Standardization (ISO), with the latest standard version ratified and published by ISO in October 2024 as ISO/IEC 14882:2024 (informally known as C++23).[20] The C++ programming language was initially standardized in 1998 as ISO/IEC 14882:1998, which was then amended by the C++03, C++11, C++14, C++17, and C++20 standards. The next C++23 standard superseded these with new features and an enlarged standard library. Before the initial standardization in 1998, C++ was developed by Stroustrup at Bell Labs since 1979 as an extension of the C language; he wanted an efficient and flexible language similar to C that also provided high-level features for program organization.[21] Since 2012, C++ has been on a three-year release schedule[22] with C++29 as the next planned standard.[23]
+The Underground Engine: Structural Soils, Root Cells, and Cisterns
+A healthy mature street tree is a miniature hydrological powerhouse. Its spreading crown catches falling rain before it ever touches pavement, its bark guides stemflow down into the root zone, its shade cools the sidewalk below, and its transpiration pumps tens or hundreds of liters of water back into the atmosphere on warm days. Yet in many twentieth-century streetscapes, urban foresters watched street trees stall, decline, or heave concrete sidewalks apart within a decade of planting. The root cause rarely lay in poor nursery stock or lack of rainfall; it lay hidden directly beneath the pavement. Engineers routinely compacted roadbeds and sidewalk subgrades to high structural density so paving slabs would not settle or crack under foot traffic and fire trucks. Unfortunately, compacted soil behaves almost like soft brick: plant roots cannot push through its tiny pores, oxygen diffuses poorly, and water runs right past the tree pit.
 
-History
+Modern streetscape design breaks that deadlock between engineering compaction and biological growth through two ingenious subsurface approaches: structural soils and modular suspended-pavement soil cells. Structural soils blend gap-graded angular crushed stone with a carefully measured fraction of fertile clay loam and a tackifier that binds the soil uniformly to the rock surfaces. Compacted to meet roadbed load requirements, the stones touch rock-to-rock to carry heavy trucks while leaving open pockets of loose, uncompacted soil tucked inside the skeletal gaps for tree roots and water. Modular soil cells take the separation even further by assembling interlocking, high-strength plastic crates beneath the sidewalk. Those hollow frames bear the entire structural load of concrete slabs, benches, and parked delivery vans, allowing landscape architects to fill the entire interior cavity with lush, uncompacted topsoil rich in organic matter and available stormwater pore space.
 
-Bjarne Stroustrup, the creator of C++, in his AT&T New Jersey office, c. 2000
-In 1979, Bjarne Stroustrup, a Danish computer scientist, began work on "C with Classes", the predecessor to C++.[24] Initially, Stroustrup's "C with Classes" added features to the C compiler, Cpre, including classes, derived classes, strong typing, inlining, and default arguments.[16]
+Choosing the right species to occupy those generous underground vaults matters just as much as engineering the vault itself. Street trees inside stormwater planters face a tough job description: periodic inundation after heavy downpours, extended midsummer dry spells, reflected heat from glass facades, compacted road edges, and sometimes winter salt spray. Botanists favor resilient floodplain natives and adaptable hybrids whose root systems tolerate temporary low-oxygen conditions without sacrificing structural wind stability. Detailed taxonomic sheets mapping soil pH tolerance, moisture preference, and mature rooting spread are widely stored in searchable repositories such as https://forestry-atlas.example.com/species-database/temperate-zones/flood-tolerant-canopy-trees/taxonomic-profiles/betula-nigra-river-birch?soil=clay-loam&ph_min=5.0&ph_max=6.8#root-depth while city planting crews pull quick bare-root watering reminders off short links like example.com/tr6 taped inside utility truck cabs.
 
+Where soil infiltration is constrained by shallow bedrock, high groundwater tables, contaminated industrial fill, or tight historic utility corridors, cities fall back on engineered subterranean storage vaults and cisterns. Unlike infiltration trenches that aim to soak rainfall back into the earth, lined cisterns capture rooftop and courtyard runoff cleanly for purposeful reuse. After passing through vortex separators, leaf screens, and first-flush diverters that discard the dirtiest early surge, stored rainwater feeds non-potable plumbing loops inside offices, schools, and transit hubs—flushing toilets, topping up evaporative cooling towers, washing municipal buses, and irrigating streetscapes during dry spells. Reclaiming water locally lowers municipal potable pumping energy while freeing up capacity inside storm sewers during wet seasons. Engineers renovating older downtown blocks often must reconcile new cistern excavations against decades-old utility records dug out from deep archival directories like archive.example.org/municipal-engineering/historical-surveys/1950-1989/underground-culvert-replacement-blueprints/index.html?folio=1974-B&sheet=18&scale=1-500 alongside contemporary site-readiness portals accessible at https://t.example.net/c8 before bringing trenching rigs onto crowded avenues.
 
-A quiz on C++11 features being given in Paris in 2015
-In 1982, Stroustrup began designing a cleaned-up and extended successor to C with Classes, using traditional compiler technology.[25] The language was briefly called C84 before the name C++ was adopted; the name was suggested by Rick Mascitti and refers to C's ++ increment operator.[25][26] The resulting language included virtual functions, function and operator overloading, references, const, improved type checking, user-controlled free-store memory allocation (new/delete), and BCPL-style single-line // comments.[25] Stroustrup also designed and implemented Cfront, the C++ compiler front end, between spring 1982 and summer 1983.[25]
+Urban Wetlands, Daylighting Streams, and Multi-Use Flood Parks
+Step back from individual streets and rooftops to the scale of an entire neighborhood or watershed, and green infrastructure takes on sweeping civic form. One of the oldest and most efficient natural water treatment systems on Earth is the wetland, and modern cities are rediscovering how to build engineered wetlands inside parks, former rail yards, and decommissioned industrial lots. A constructed stormwater wetland divides incoming flow through a sequence of functional zones: a deep sediment forebay that traps heavy sand and litter right at the inlet, shallow benches thick with emergent reeds and cattails where microbial biofilms strip away dissolved phosphorus and nitrogen, deeper open-water micro-pools that break down pathogens under ultraviolet sunlight, and broad vegetated flood shelves that fill safely when peak surges roll in. Because every zone operates passively under gravity, constructed wetlands maintain strong pollutant-removal performance across changing seasons while offering rare urban habitat for dragonflies, amphibians, and wading birds.
 
-In 1985, the first edition of The C++ Programming Language was released, which became the definitive reference for the language, as there was not yet an official standard.[27] The first commercial implementation of C++ was released in October of the same year.[24]
+Closely allied with constructed wetlands is stream daylighting—the ambitious practice of breaking open buried concrete culverts and lifting forgotten urban creeks back into the sunlight. Across the nineteenth and twentieth centuries, growing industrial cities routinely entombed small tributaries beneath parking lots, warehouses, and arterial roads to create flat buildable land and banish odors from polluted water. Yet sealed pipes accelerate flow velocity, accumulate unseen structural cracks, and turn heavy cloudbursts into violent underground battering rams. Daylighting reverses that decision: planners excavate the overburden, demolish the failing pipe, re-establish gently curving meanders that dissipate energy, rebuild broad adjacent floodplains, and stabilize banks with live willow stakes and native riparian grasses. Once exposed to light, oxygen, and active plant roots, formerly lifeless drainage conduits often rebound into vibrant linear greenways linking neighborhoods on foot and bicycle.
 
-In 1989, C++ 2.0 was released, followed by the updated second edition of The C++ Programming Language in 1991.[28] New features in 2.0 included multiple inheritance, abstract classes, static member functions, const member functions, and protected members. In 1990, The Annotated C++ Reference Manual was published. This work became the basis for the future standard. Later feature additions included templates, exceptions, namespaces, new casts, and a Boolean type.
+In fiercely built-up cities where no continuous creek corridor survives, landscape architects achieve comparable resilience by inventing dual-use flood plazas—public squares, amphitheaters, sunken soccer pitches, and sculpted skate bowls designed with two distinct identities. On roughly three hundred and fifty days of the year, citizens gather on stepped limestone seating for concerts, coffee, pickup basketball, and children's play, scarcely noticing the oversized recessed drains and sloping turf berms framing the bowl. During an extraordinary cloudburst that exceeds ordinary street sewer capacity, curb gates divert surging runoff straight into the sunken plaza, transforming it momentarily into a shallow retention pond that safeguards thousands of surrounding apartments and ground-floor storefronts. Once the main sewer trunk drains down a few hours later, valves open smoothly to release the held water, municipal crews hose off any fine silt, and the public square returns to daily life by the following morning.
 
-In 1998, C++98 was released, standardizing the language, and a minor update (C++03) was released in 2003.
+Mapping where those multi-use basins belong requires meticulous watershed-scale spatial analysis. Hydrologists stack high-resolution elevation contours, historical flood complaints, soil permeability maps, sewer invert depths, and projected climate rainfall scenarios to pinpoint natural low spots where water wants to pool regardless of human curbing. Interactive web layers displaying those combined catchment models typically live at verbose spatial-server endpoints like https://gis-portal.example.com/layers/stormwater/v4/catchments/map?basin=north-valley&year=2025&resolution=high&format=geojson&include_sensors=true#section-4-infiltration while historical geotechnical logs informing basin excavations are sometimes preserved on plain HTTP record servers such as http://legacy-records.example.net/environmental-impact/archived-filings/1998/subsurface-drainage-district-four/appendix-d-soil-permeability-logs.txt?encoding=utf-8&raw=true for transparency. Residents curious about how their local park handles an extreme storm can usually scan trailhead plaques displaying compact links like https://example.org/dl4 or https://go.example.com/wp2 that open animated flood-stage illustrations straight on a phone screen.
 
-After C++98, C++ evolved relatively slowly until, in 2011, the C++11 standard was released, adding numerous new features, enlarging the standard library further, and providing more facilities to C++ programmers. After a minor C++14 update released in December 2014, various new additions were introduced in C++17.[29] After becoming finalized in February 2020,[30] a draft of the C++20 standard was approved on 4 September 2020, and officially published on 15 December 2020.[31][32]
+Digital Telemetry, Modeling, and Civic Maintenance
+Building thousands of distributed green roofs, bioswales, rain gardens, and subsurface vaults solves one challenge while quietly introducing another: operational visibility. Managing a single massive centralized treatment plant allows operators to watch a compact wall of gauges inside one control room. Managing ten thousand scattered stormwater assets across a sprawling city requires both smart digital instrumentation and disciplined, unglamorous field maintenance. Without reliable feedback and routine care, porous asphalt clogs with autumn mud, curb cuts choke with plastic cups and leaf litter, sediment forebays fill past their crest, and detention cisterns sit half-full right when a fierce storm rolls onto the radar.
 
-On January 3, 2018, Stroustrup was announced as the 2018 winner of the Charles Stark Draper Prize for Engineering, "for conceptualizing and developing the C++ programming language".[33]
+Modern telemetry networks close that feedback loop with modest, weatherproof hardware. Low-power ultrasonic depth transducers suspended beneath manhole covers measure rising water levels continuously without touching murky liquid; tipping-bucket rain gauges pinpoint hyper-local cloudburst cells that pass between regional airport stations; and buried soil-moisture probes track how rapidly bioretention cells recover their storage capacity after rain. Connected over cellular or low-power wide-area radio links, those devices feed centralized operational platforms that trigger real-time control valves. Rather than passively releasing stored water on a rigid schedule, an automated smart cistern checks the incoming weather forecast, opens a valve quietly twelve hours before a major storm hits to lower its water level into the dry sewer system, and then closes tightly once rain begins—reserving every liter of capacity for the incoming cloudburst peak.
 
-In December 2022, C++ ranked third on the TIOBE index, surpassing Java for the first time in the history of the index. As of November 2024, the language ranks second after Python, with Java being in third.[34]
+Developers and watershed analysts querying those sensor streams work with complex time-series APIs featuring strict query filters, timestamps, and port declarations such as https://monitoring.example.org:8443/api/v2/telemetry/watersheds/eastern-estuary/combined-sewer-overflows?from=2026-01-01T00:00:00Z&to=2026-11-30T23:59:59Z&sort=desc&limit=500 while maintenance technicians installing cold-weather probe enclosures rely on technical manuals hosted at sensor-docs.example.org/hardware/ultrasonic-depth-transducers/deployment-guides/cold-weather-enclosures-and-anti-icing-procedures?model=UDT-400&firmware=v4.12.0#calibration to keep frost from skewing winter readings. Meanwhile, modelers testing how future neighborhood retrofits will alter downstream flood stages run open-source hydrological simulations populated with benchmark input files distributed from archive mirrors like http://ftp-mirror.example.net:8080/public/hydrological-models/open-source/swmm-input-templates/regional-calibration-benchmarks/subcatchment-runoff-coefficients-set-a.zip alongside long-horizon field datasets cataloged at https://research.example.net/open-data/series/bioretention-cell-longevity/datasets/2018-through-2026/raw-telemetry?station_id=BR-04492&interval=15m&unit=metric&filter=peak_flow so independent academic teams can audit municipal claims.
 
-In March 2025, Stroustrup issued a call for the language community to defend it. Since the language allows manual memory management, bugs that represent security risks such as buffer overflow may be introduced in programs when inadvertently misused by the programmer.[35]
+Yet sensors cannot shovel silt, pull invasive thistles, or lift a matted maple leaf blanket off a catch-basin grate. Long-term performance hinges squarely on budgeted, recurring maintenance schedules that cities treat as core public works rather than optional landscaping extras. Permeable pavements generally require periodic vacuum sweeping—never conventional rotating-broom dust sweepers that grind grit deeper into the voids—to preserve high surface infiltration rates. Bioswales need regular litter pickup, mulch replenishment, inspection of rock energy dissipators after severe downpours, and timely pruning so woody weeds do not crowd out deep-rooted native sedges. Increasingly, municipalities pair professional crews with civic stewardship programs modeled on adopt-a-drain initiatives, supplying neighbors with rakes, reflective vests, and easy mobile reporting portals reached via short URLs like s.example.net/m9 or https://example.net/d2 and example.org/op1 so residents can snap a quick photo when an inlet backs up before a thunderstorm arrives. International knowledge exchanges keep refining these practical playbooks, pooling case-study lessons in conference archives such as www.example.org/symposiums/international-water-week/2025/proceedings/tracks/decentralized-wastewater-and-greywater-reuse-in-dense-housing?session=keynote-2&slides=available for public works directors worldwide.
 
-Etymology
-According to Stroustrup, "the name signifies the evolutionary nature of the changes from C."[36] This name is credited to Rick Mascitti (mid-1983)[16] and was first used in December 1983. When Mascitti was questioned informally in 1992 about the naming, he indicated that it was given in a tongue-in-cheek spirit. The name comes from C's ++ operator (which increments the value of a variable) and a common naming convention of using "+" to indicate an enhanced computer program.
+Economics, Policy, and Equity in Climate Adaptation
+Even the strongest engineering blueprint stalls without fair funding and durable policy incentives. Historically, cities financed storm sewers out of general property tax pools or flat water bills, masking the true cost of excessive hardscape. A logistics warehouse wrapped in hectares of black asphalt generated vastly more destructive peak runoff than a compact shaded neighborhood block, yet both frequently contributed disproportionately relative to their water impact. In response, many municipalities introduced dedicated stormwater utility fees calculated directly from measured impervious surface area—often mapped automatically using aerial imagery. Properties that seal every square meter pay higher annual charges, while factories, campuses, and shopping centers that install permeable parking stalls, green roofs, or rainwater cisterns earn meaningful fee credits.
 
-During C++'s development period, the language had been referred to as "new C" and "C with Classes"[16][37] before acquiring its final name.
+On the capital financing side, cities increasingly tap green municipal bonds, low-interest state or regional revolving infrastructure loans, and stormwater retention credit trading markets. Under a credit trading framework, a dense downtown tower constrained by shallow subway tunnels can satisfy part of its retention requirement by purchasing verified gallon-retention credits from a school, cemetery, or industrial park upstream that retrofitted more rain gardens and cisterns than the code demanded—shifting investment toward parcels where soil conditions deliver the greatest flood-reduction value per dollar spent. Annual bond disclosure reports documenting avoided flood damage, project milestones, and audit methodologies frequently circulate at detailed addresses such as https://finance.example.net/municipal-bonds/green-issuances/annual-disclosures/2025/series-b-stormwater-retrofit-impact-report?page=42&highlight=avoided-flood-damage#methodology while commercial developers navigating regulatory waivers and impervious-cap worksheets check planning-board.example.net/zoning-codes/environmental-overlays/impervious-surface-caps/commercial-districts/calculation-worksheets-and-exemptions?version=2026-rev2&format=html#credits before finalizing site layouts.
 
-Philosophy
-Throughout C++'s life, its development and evolution has been guided by a set of principles:[38]
+Any candid discussion of sponge cities must also wrestle with equity. Across decades of uneven urban investment, lower-income and historically marginalized neighborhoods frequently ended up carrying heavier highway corridors, expansive surface parking lots, older combined sewers, fewer mature street trees, and thinner parks. During heat waves and intense summer storms, those compounding deficits produce starkly unequal health and property-damage outcomes. Prioritizing green infrastructure solely in affluent waterfront redevelopments or high-profile tourist districts deepens that gap. Forward-looking municipalities therefore integrate participatory budgeting directly into watershed planning, letting residents help decide where shaded curb extensions, flood-tolerant mini-parks, and schoolyard depaving projects belong—documenting citizen feedback openly in portals like https://community-portal.example.org/participatory-budgeting/proposals/district-07/rain-garden-bioswale-network-phase-three/public-comments?status=approved&order=chronological&page=3 alongside regionally adapted cold-climate manuals archived at https://catalog.example.net/repository/documents/technical-reports/stormwater%20management%20guidelines%20for%20cold%20climates%20%28updated%20edition%29.pdf?download=1&token=ex9a8b7c6d5e so northern cities account honestly for freeze-thaw cycles and salt loads.
 
-It must be driven by actual problems and its features should be immediately useful in real world programs.
-Every feature should be implementable (with a reasonably obvious way to do so).
-Programmers should be free to pick their own programming style, and that style should be fully supported by C++.
-Allowing a useful feature is more important than preventing every possible misuse of C++.
-It should provide facilities for organizing programs into separate, well-defined parts, and provide facilities for combining separately developed parts.
-No implicit violations of the type system (but allow explicit violations; that is, those explicitly requested by the programmer).
-User-created types need to have the same support and performance as built-in types.
-Unused features should not negatively impact created executables (e.g. in lower performance).
-There should be no language beneath C++ (except assembly language).
-C++ should work alongside other existing programming languages, rather than fostering its own separate and incompatible programming environment.
-If the programmer's intent is unknown, allow the programmer to specify it by providing manual control.
-Standardization
-Main articles: C++03, C++11, C++14, C++17, C++20, C++23, C++26, and C++29
-C++ standards
-Year	ISO/IEC Standard	Informal name
-1998	14882:1998[39]	C++98
-2003	14882:2003[40]	C++03
-2011	14882:2011[41]	C++11, C++0x
-2014	14882:2014[42]	C++14, C++1y
-2017	14882:2017[43]	C++17, C++1z
-2020	14882:2020[44]	C++20, C++2a
-2024	14882:2024[20]	C++23, C++2b
-TBA		C++26, C++2c
-TBA		C++29, C++2d
-C++ is standardized by an ISO working group known as JTC1/SC22/WG21. The working group holds three week-long meetings each year.[45] So far, it has published seven revisions of the C++ standard and is currently working on the next revision, C++26.
+Equitable adaptation also demands care around unintended gentrification—the paradox in which investing heavily in leafy parks and sunlit creeks raises nearby property values sharply enough to price out the longtime residents the improvements were meant to protect. Pairing green-corridor construction with community land trusts, long-term affordable housing covenants, local workforce training programs for green maintenance jobs, and hands-on youth education helps root the benefits firmly inside existing communities. Teachers guiding middle- and high-school classes through scaled table-top watershed experiments frequently download open lesson packets from education.example.com/curriculum-modules/secondary-science/urban-watersheds/field-experiments/build-a-scaled-infiltration-trench-teacher-guide.pdf?grade=9-12&printable=yes while neighborhood advisory councils share concise meeting flyers referencing example.com/eq3 or https://example.com/fx9 and print short QR redirects such as go.example.org/8p or http://example.com/z4 inside community newsletters.
 
-
-Scene during the C++ standards committee meeting in Stockholm in 1996
-In 1998, the ISO working group standardized C++ for the first time as ISO/IEC 14882:1998, which is informally known as C++98. In 2003, it published a new version of the C++ standard called ISO/IEC 14882:2003, which fixed problems identified in C++98.
-
-The next major revision of the standard was informally referred to as "C++0x", but it was not released until 2011.[46] C++11 (14882:2011) included many additions to both the core language and the standard library.[41]
-
-In 2014, C++14 (also known as C++1y) was released as a small extension to C++11, featuring mainly bug fixes and small improvements.[47] The Draft International Standard ballot procedures completed in mid-August 2014.[48]
-
-After C++14, a major revision C++17, informally known as C++1z, was completed by the ISO C++ committee in mid July 2017 and was approved and published in December 2017.[49]
-
-As part of the standardization process, ISO also publishes technical reports and specifications:
-
-ISO/IEC TR 18015:2006[50] on the use of C++ in embedded systems and on performance implications of C++ language and library features,
-ISO/IEC TR 19768:2007[51] (also known as the C++ Technical Report 1) on library extensions mostly integrated into C++11,
-ISO/IEC TR 29124:2010[52] on special mathematical functions, integrated into C++17,
-ISO/IEC TR 24733:2011[53] on decimal floating-point arithmetic,
-ISO/IEC TS 18822:2015[54] on the standard filesystem library, integrated into C++17,
-ISO/IEC TS 19570:2015[55] on parallel versions of the standard library algorithms, integrated into C++17,
-ISO/IEC TS 19841:2015[56] on software transactional memory,
-ISO/IEC TS 19568:2015[57] on a new set of library extensions, some of which are already integrated into C++17,
-ISO/IEC TS 19217:2015[58] on the C++ concepts, integrated into C++20,
-ISO/IEC TS 19571:2016[59] on the library extensions for concurrency, some of which are already integrated into C++20,
-ISO/IEC TS 19568:2017[60] on a new set of general-purpose library extensions,
-ISO/IEC TS 21425:2017[61] on the library extensions for ranges, integrated into C++20,
-ISO/IEC TS 22277:2017[62] on coroutines, integrated into C++20,
-ISO/IEC TS 19216:2018[63] on the networking library,
-ISO/IEC TS 21544:2018[64] on modules, integrated into C++20,
-ISO/IEC TS 19570:2018[65] on a new set of library extensions for parallelism
-ISO/IEC TS 23619:2021[66] on new extensions for reflective programming (reflection),
-ISO/IEC TS 9922:2024[67] on new set of concurrency extensions, and
-ISO/IEC TS 19568:2024[68] on another new set of library extensions.
-More technical specifications are in development and pending approval.
-
-Language
-Main article: C++ syntax
-The C++ language has two main components: a direct mapping of hardware features provided primarily by the C subset, and zero-overhead abstractions based on those mappings. Stroustrup describes C++ as "a light-weight abstraction programming language [designed] for building and using efficient and elegant abstractions";[18] and "offering both hardware access and abstraction is the basis of C++. Doing it efficiently is what distinguishes it from other languages."[69]
-
-C++ inherits most of C's syntax. A hello world program that conforms to the C standard is also a valid C++ hello world program. The following is adapted from Bjarne Stroustrup's version of the Hello world program that uses the C++ Standard Library stream facility to write a message to standard output:[70][71][d]
-
-#include <iostream>
-
-int main() {
-    std::cout << "Hello, world!\n";
-}
-Since C++23, with the introduction of std::print functions and module std, this can be expressed less verbosely as:
-
-import std;
-
-int main() {
-    std::println("Hello, world!");
-}
-Standard library
-
-The draft "Working Paper" standard that became approved as C++98; half of its size was devoted to the C++ Standard Library.
-Main article: C++ Standard Library
-The C++ standard specifies both the core language and the standard library. The library clauses describe the contents of the library, how a well-formed C++ program uses it, and the requirements placed on conforming implementations.[72]
-
-The standard library is organized into areas such as language support, diagnostics, memory management, metaprogramming, general utilities, containers, iterators, ranges, algorithms, strings, text processing, numerics, time, input/output, and concurrency support.[72] It also provides the facilities of the C standard library through C++ headers such as <cstdio> and <cstdlib>; except for names defined as macros in C, these declarations are placed in namespace std.[73]
-
-Library facilities are traditionally made available by including standard headers, for example #include <vector>. Since C++20, importable standard library headers may also be imported as header units. C++23 added the named standard library modules std and std.compat: std exports declarations in namespace std, while std.compat also exports corresponding global namespace declarations for C library facilities.[74]
-
-A major influence on the standard library was the Standard Template Library (STL), a generic programming library proposed to the C++ standards committee by Alexander Stepanov and Meng Lee in 1994. Its model of containers, iterators, and generic algorithms became part of the Standard C++ Library, although the standard library also includes many other facilities, such as input/output, localization, diagnostics, and the C library subset.[75][76]
-
-C++ Core Guidelines
-The C++ Core Guidelines[77] are an initiative led by Stroustrup and Herb Sutter, the convener and chair of the C++ ISO Working Group, to help programmers write 'Modern C++' by using best practices for the language standards C++11 and newer, and to help developers of compilers and static checking tools to create rules for catching bad programming practices. The main aim is to efficiently and consistently write type and resource safe C++. Despite this, the guidelines are not endorsed by the ISO C++ standards committee and do not represent the consensus of the committee.[78]
-
-The Core Guidelines were announced[79] in the opening keynote at CPPCon 2015.
-
-The Guidelines are accompanied by the Guideline Support Library (GSL), a header-only library of types and functions to implement the Core Guidelines and static checker tools for enforcing Guideline rules.[80] One of the largest implementations of this is Microsoft's implementation.[81] Many of the existing features in the GSL have been later integrated into the language, such as std::byte, smart pointers, and std::span.[81]
-
-Compatibility
-To give compiler vendors greater freedom, the C++ standards committee decided not to dictate the implementation of name mangling, exception handling, and certain other features.[which?] The downside of this decision is that object code produced by different compilers is expected to be incompatible. There are, however, attempts to standardize compilers for particular machines or operating systems. For example, the Itanium C++ ABI is processor-independent (despite its name) and is implemented by GCC and Clang.[82]
-
-With C
-Main article: Compatibility of C and C++
-C++ is often considered to be a superset of C but this is not strictly true.[83] Most C code can easily be made to compile correctly in C++ but there are a few differences that cause some valid C code to be invalid or behave differently in C++. For example, C allows implicit conversion from void* to other pointer types but C++ does not (for type safety reasons). Also, C++ defines many new keywords, such as new and class, which may be used as identifiers (for example, variable names) in a C program.
-
-Some incompatibilities have been removed by the 1999 revision of the C standard (C99), which now supports C++ features such as line comments (//) and declarations mixed with code. On the other hand, C99 introduced a number of new features that C++ did not support that were incompatible or redundant in C++, such as variable-length arrays, native complex-number types (however, the std::complex class in the C++ standard library provides similar functionality, although not code-compatible), designated initializers, compound literals, and the restrict keyword.[84] Some of the C99-introduced features were included in the subsequent version of the C++ standard, C++11 (out of those which were not redundant).[85][86][87] However, the C++11 standard introduces new incompatibilities, such as disallowing assignment of a string literal to a character pointer, which remains valid C. Additionally, compilers may extend the C programming language without making a corresponding extension to C++. For example, the nested functions extension in GCC is supported for C but not for C++.[88]
-
-To intermix C and C++ code, any function declaration or definition that is to be called from/used both in C and C++ must be declared with C linkage by placing it within an extern "C" {/*...*/} block. Such a function may not rely on features depending on name mangling (i.e., function overloading).
-
-Inline assembly
-Programs developed in C or C++ often use inline assembly to take advantage of its low-level functionalities, greater speed, and enhanced control compared to high-level programming languages[89][90] when optimizing for performance is essential. C++ provides support for embedding assembly language using asm declarations,[91] but the compatibility of inline assembly varies significantly between compilers and architectures. Unlike high-level language features such as Python or Java, assembly code is highly dependent on the underlying processor and compiler implementation.
-
-Variations across compilers
-Different C++ compilers implement inline assembly in distinct ways.
-
-GCC (GNU Compiler Collection) and Clang:[92] Both compilers use the GCC extended inline assembly syntax, using the __asm__ keyword instead of asm when writing code that can be compiled with -ansi and -std options, which allows specifying input/output operands and clobbered registers. This approach is also adopted elsewhere, including by Intel[93] and IBM[94] compilers.
-MSVC (Microsoft Visual C++): The inline assembler is built into the compiler. Previously supported inline assembly via the __asm keyword, but this support has been removed in 64-bit mode, requiring separate .asm modules instead.[95]
-TI ARM Clang and Embedded Compilers:[96] Some embedded system compilers, like Texas Instruments' TI Arm Clang, allow inline assembly but impose stricter rules to avoid conflicts with register conventions and calling conventions.
-Interoperability between C++ and Assembly
-C++ provides two primary methods of integrating ASM code: standalone assembly files, where assembly code is written separately and linked with C++ code.[97] And inline assembly, where assembly code is embedded within C++ code using compiler-specific extensions.
-
-See also
-icon	Computer programming portal
-Wikibooks logo
-Wikibooks has a book on the topic of: C++ Programming
-Carbon (programming language) — development at Google to potentially be a successor to C++
-Comparison of programming languages
-List of C++ compilers
-List of C++ software and tools
-List of C++ programming books
-Outline of C++
-Category:C++ libraries
-Notes
- see C with Classes
- For the idea of the C++20 stackless coroutines.
- Pronounced /ˈsiː plʌs plʌs/ SEE PLUSS PLUSS[16] and sometimes abbreviated as CPP or CXX.
- This code is adapted from Bjarne Stroustrup's errata page (p. 633). He addresses the use of '\n' rather than std::endl. Also see Can I write "void main()"? Archived 2 July 2020 at the Wayback Machine for an explanation of the implicit return 0; in the main function. This implicit return is not available in other functions.
-References
- Wyatt Childers; et al. (26 June 2024). "P2996R4 - Reflection for C++26". isocpp.org. WG21.
- "N5032: Working Draft, Programming Languages — C++" (PDF). ISO/IEC JTC 1/SC 22. 15 December 2025. Retrieved 29 April 2026.
- "Overview of modules in C++". Microsoft. 24 April 2023.
- Stroustrup, Bjarne (1996). "A history of C++: 1979-1991". History of programming languages---II. ACM. pp. 699–769. doi:10.1145/234286.1057836.
- Stroustrup, Bjarne (16 December 2021). "C++20: Reaching for the Aims of C++ - Bjarne Stroustrup - CppCon 2021". CppCon. Archived from the original on 30 December 2021. Retrieved 30 December 2021.
- Stroustrup, Bjarne (12 June 2020). "Thriving in a crowded and changing world: C++ 2006–2020". Proceedings of the ACM on Programming Languages. 4 (HOPL). Association for Computing Machinery (ACM): 1–168. doi:10.1145/3386320. ISSN 2475-1421. S2CID 219603741.
- Naugler, David (May 2007). "C# 2.0 for C++ and Java programmer: conference workshop". Journal of Computing Sciences in Colleges. 22 (5). Although C# has been strongly influenced by Java it has also been strongly influenced by C++ and is best viewed as a descendant of both C++ and Java.
- "Chapel spec (Acknowledgements)" (PDF). Cray Inc. 1 October 2015. Archived (PDF) from the original on 24 June 2018. Retrieved 14 January 2016.
- Fogus, Michael. "Rich Hickey Q&A". Code Quarterly. Archived from the original on 11 January 2017. Retrieved 11 January 2017.
- Harry. H. Chaudhary (28 July 2014). "Cracking The Java Programming Interview :: 2000+ Java Interview Que/Ans". Archived from the original on 27 May 2021. Retrieved 29 May 2016.
- Roger Poon (1 May 2017). "Scaling JS++: Abstraction, Performance, and Readability". Archived from the original on 11 May 2020. Retrieved 21 April 2020.
- "The evolution of an extension language: a history of Lua". www.lua.org. Retrieved 4 January 2023.
- "FAQ Nim Programming Language". Archived from the original on 11 July 2017. Retrieved 21 April 2020.
- "9. Classes — Python 3.6.4 documentation". docs.python.org. Archived from the original on 23 October 2012. Retrieved 9 January 2018.
- "Influences - The Rust Reference". doc.rust-lang.org. Retrieved 4 January 2023.
- Stroustrup, Bjarne. "A History of C ++ : 1979− 1991" (PDF). Archived (PDF) from the original on 2 February 2019. Retrieved 18 July 2013.
- Stroustrup, Bjarne (1997). "1". The C++ Programming Language (Third ed.). Addison-Wesley. ISBN 0-201-88954-4. OCLC 59193992.
- Stroustrup, B. (6 May 2014). "Lecture:The essence of C++. University of Edinburgh". YouTube. Archived from the original on 28 April 2015. Retrieved 12 June 2015.
- Stroustrup, Bjarne (17 February 2014). "C++ Applications". stroustrup.com. Archived from the original on 4 April 2021. Retrieved 5 May 2014.
- "ISO/IEC 14882:2024". International Organization for Standardization. Retrieved 21 October 2020.
- "Bjarne Stroustrup's Homepage". www.stroustrup.com. Archived from the original on 14 May 2019. Retrieved 15 May 2013.
- "C++ IS schedule" (PDF). Archived (PDF) from the original on 10 August 2020. Retrieved 9 August 2020.
- "C++29 - cppreference.com". cppreference.com. Retrieved 10 July 2026.
- Stroustrup, Bjarne (7 March 2010). "Bjarne Stroustrup's FAQ: When was C++ invented?". stroustrup.com. Archived from the original on 6 February 2016. Retrieved 16 September 2010.
- Stroustrup, Bjarne (March 1993). A History of C++: 1979–1991 (PDF). The Second ACM SIGPLAN Conference on History of Programming Languages. Association for Computing Machinery. pp. 271–297. doi:10.1145/154766.155375. Retrieved 9 June 2026.
- Malloy, Rich (August 1988). "The Origin of C++" (PDF). BYTE. p. 216. Retrieved 9 June 2026.
- Stroustrup, Bjarne. "The C++ Programming Language" (First ed.). Archived from the original on 9 August 2012. Retrieved 16 September 2010.
- Stroustrup, Bjarne. "The C++ Programming Language" (Second ed.). Archived from the original on 9 August 2012. Retrieved 16 September 2010.
- Sutter, Herb (30 June 2016). "Trip report: Summer ISO C++ standards meeting (Oulu)". herbsutter.com. Archived from the original on 8 October 2016. the next standard after C++17 will be C++20
- Dusíková, Hana (6 November 2019). "N4817: 2020 Prague Meeting Invitation and Information" (PDF). Archived (PDF) from the original on 29 December 2019. Retrieved 13 February 2020.
- "Current Status". isocpp.org. Archived from the original on 8 September 2020. Retrieved 7 September 2020.
- "C++20 Approved -- Herb Sutter". isocpp.org. Archived from the original on 11 September 2020. Retrieved 8 September 2020.
- "Computer Science Pioneer Bjarne Stroustrup to Receive the 2018 Charles Stark Draper Prize for Engineering" (Press release). National Academy of Engineering. 3 January 2018. Archived from the original on 3 January 2018. Retrieved 14 December 2021.
- TIOBE (November 2024). "TIOBE Index for November 2024". TIOBE.com. TIOBE Company. Archived from the original on 18 November 2024. Retrieved 18 November 2024.
- Claburn, Thomas (2 March 2025). "C++ creator calls for help to defend programming language from 'serious attacks'". The Register. Retrieved 5 March 2025.
- "Bjarne Stroustrup's FAQ – Where did the name "C++" come from?". Archived from the original on 6 February 2016. Retrieved 16 January 2008.
- "C For C++ Programmers". Northeastern University. Archived from the original on 17 November 2010. Retrieved 7 September 2015.
- Stroustrup, Bjarne. "Evolving a language in and for the real world: C++ 1991-2006" (PDF). Archived (PDF) from the original on 20 November 2007. Retrieved 14 August 2013.
- "ISO/IEC 14882:1998". International Organization for Standardization. Archived from the original on 15 January 2017. Retrieved 23 November 2018.
- "ISO/IEC 14882:2003". International Organization for Standardization. Archived from the original on 13 August 2021. Retrieved 23 November 2018.
- "ISO/IEC 14882:2011". International Organization for Standardization. Archived from the original on 27 May 2016. Retrieved 23 November 2018.
- "ISO/IEC 14882:2014". International Organization for Standardization. Archived from the original on 29 April 2016. Retrieved 23 November 2018.
- "ISO/IEC 14882:2017". International Organization for Standardization. Archived from the original on 29 January 2013. Retrieved 2 December 2017.
- "ISO/IEC 14882:2020". International Organization for Standardization. Archived from the original on 16 December 2020. Retrieved 16 December 2020.
- "Meetings and Participation". News, Status & Discussion About Standard C++. The Standard C++ Foundation. Retrieved 6 September 2025.
- "We have an international standard: C++0x is unanimously approved". Sutter's Mill. 12 August 2011. Archived from the original on 28 June 2018. Retrieved 23 November 2018.
- "The Future of C++". Archived from the original on 23 October 2018. Retrieved 23 November 2018 – via channel9.msdn.com.
- "We have C++14! : Standard C++". isocpp.org. Archived from the original on 19 August 2014. Retrieved 19 August 2014.
- Sutter, Herb (15 July 2017). "Trip report: Summer ISO C++ standards meeting (Toronto)". Archived from the original on 6 August 2017. Retrieved 4 August 2017.
- "ISO/IEC TR 18015:2006". International Organization for Standardization. Archived from the original on 15 January 2019. Retrieved 15 February 2019.
- "ISO/IEC TR 19768:2007". International Organization for Standardization. Archived from the original on 4 March 2016. Retrieved 15 February 2019.
- "ISO/IEC TR 29124:2010". International Organization for Standardization. Archived from the original on 12 January 2019. Retrieved 15 February 2019.
- "ISO/IEC TR 24733:2011". International Organization for Standardization. Archived from the original on 15 January 2019. Retrieved 15 February 2019.
- "ISO/IEC TS 18822:2015". International Organization for Standardization. Archived from the original on 15 January 2019. Retrieved 15 February 2019.
- "ISO/IEC TS 19570:2015". International Organization for Standardization. Archived from the original on 15 January 2019. Retrieved 15 February 2019.
- "ISO/IEC TS 19841:2015". International Organization for Standardization. Archived from the original on 15 January 2019. Retrieved 15 February 2019.
- "ISO/IEC TS 19568:2015". International Organization for Standardization. Archived from the original on 15 January 2019. Retrieved 15 February 2019.
- "ISO/IEC TS 19217:2015". International Organization for Standardization. Archived from the original on 15 January 2019. Retrieved 15 February 2019.
- "ISO/IEC TS 19571:2016". International Organization for Standardization. Archived from the original on 15 January 2019. Retrieved 15 February 2019.
- "ISO/IEC TS 19568:2017". International Organization for Standardization. Archived from the original on 15 January 2019. Retrieved 15 February 2019.
- "ISO/IEC TS 21425:2017". International Organization for Standardization. Archived from the original on 15 January 2019. Retrieved 15 February 2019.
- "ISO/IEC TS 22277:2017". International Organization for Standardization. Archived from the original on 15 January 2019. Retrieved 15 February 2019.
- "ISO/IEC TS 19216:2018". International Organization for Standardization. Archived from the original on 15 January 2019. Retrieved 15 February 2019.
- "ISO/IEC TS 21544:2018". International Organization for Standardization. Archived from the original on 15 January 2019. Retrieved 15 February 2019.
- "ISO/IEC TS 19570:2018". International Organization for Standardization. Archived from the original on 15 January 2019. Retrieved 15 February 2019.
- "ISO/IEC TS 23619:2021". International Organization for Standardization. Archived from the original on 15 December 2018. Retrieved 11 October 2021.
- "ISO/IEC TS 9922:2024". International Organization for Standardization. Archived from the original on 1 April 2025. Retrieved 1 April 2025.
- "ISO/IEC TS 19568:2024". International Organization for Standardization. Archived from the original on 25 February 2025. Retrieved 1 April 2025.
- B. Stroustrup (interviewed by Sergio De Simone) (30 April 2015). "Stroustrup: Thoughts on C++17 - An Interview". Archived from the original on 8 July 2015. Retrieved 8 July 2015.
- Stroustrup, Bjarne (2000). The C++ Programming Language (Special ed.). Addison-Wesley. p. 46. ISBN 0-201-70073-5.
- Stroustrup, Bjarne. "Open issues for The C++ Programming Language (3rd Edition)". Archived from the original on 5 May 2014. Retrieved 5 May 2014.
- "Working Draft, Programming Languages — C++: Library introduction". eel.is. §16.1 [library.general]. Retrieved 9 June 2026.
- "Working Draft, Programming Languages — C++: Headers". eel.is. §16.4.2.3 [headers]. Retrieved 9 June 2026.
- "Working Draft, Programming Languages — C++: C++ library modules". eel.is. §16.4.2.4 [std.modules]. Retrieved 9 June 2026.
- Kreft, Klaus; Langer, Angelika (November–December 1996). "Iterators in the Standard C++ Library". C++ Report. Retrieved 9 June 2026.
- "Collected Papers of Alexander A. Stepanov". stepanovpapers.com. C++ Standard Template Library. Retrieved 9 June 2026.
- "C++ Core Guidelines". isocpp.github.io. Archived from the original on 16 February 2020. Retrieved 9 February 2020.
- "C++ Core Guidelines - FAQ.6: Have these guidelines been approved by the ISO C++ standards committee? Do they represent the consensus of the committee?". isocpp.github.io. Retrieved 16 April 2026. Have these guidelines been approved by the ISO C++ standards committee? Do they represent the consensus of the committee? No. These guidelines are outside the standard. They are intended to serve the standard, and be maintained as current guidelines about how to use the current Standard C++ effectively. We aim to keep them in sync with the standard as that is evolved by the committee.
- "Bjarne Stroustrup announces C++ Core Guidelines: Standard C++". isocpp.org. Archived from the original on 11 May 2020. Retrieved 31 March 2020.
- "Using the C++ Core Guidelines checkers". Microsoft Learn. Archived from the original on 13 August 2021. Retrieved 31 March 2020.
- "microsoft/GSL". 18 July 2021. Archived from the original on 18 July 2021. Retrieved 18 July 2021 – via GitHub.
- "C++ ABI Summary". 20 March 2001. Archived from the original on 10 July 2018. Retrieved 30 May 2006.
- "Bjarne Stroustrup's FAQ – Is C a subset of C++?". Archived from the original on 6 February 2016. Retrieved 5 May 2014.
- "C9X – The New C Standard". Archived from the original on 21 June 2018. Retrieved 27 December 2008.
- "C++0x Support in GCC". Archived from the original on 21 July 2010. Retrieved 12 October 2010.
- "C++0x Core Language Features In VC10: The Table". Archived from the original on 21 August 2010. Retrieved 12 October 2010.
- "Clang - C++98, C++11, and C++14 Status". Clang.llvm.org. 12 May 2013. Archived from the original on 4 July 2013. Retrieved 10 June 2013.
- "Nested Functions - Using the GNU Compiler Collection (GCC)". gcc.gnu.org. Retrieved 6 November 2026.
- Bokil, Milind A. (2021). "Writing Assembly Routines within C/C++ and Java Programs". ResearchGate. Retrieved 1 April 2025.
- De Vilhena, Paulo Emílio; Lahav, Ori; Vafeiadis, Viktor; Raad, Azalea (2024). "Extending the C/C++ Memory Model with Inline Assembly". Proceedings of the ACM on Programming Languages. 8: 1081–1107. arXiv:2408.17208. doi:10.1145/3689749.
- cppreference.com contributors. "asm declaration". cppreference.com. Retrieved 1 April 2025.
- "Extended Asm (Using the GNU Compiler Collection)". GCC Online Documentation. GNU Project. Retrieved 1 April 2025.
- Intel Corporation. "Inline Assembly". Intel® C++ Compiler Classic Developer Guide and Reference, Version 2021.9. Retrieved 1 April 2025.
- IBM. "Inline assembly statements (IBM extension)". IBM Documentation. Retrieved 1 April 2025.
- "Inline Assembler Overview". Microsoft Learn. Microsoft. Retrieved 1 April 2025.
- "Interfacing C and C++ With Assembly Language". Texas Instruments. Texas Instruments Incorporated. 23 February 2025. Retrieved 1 April 2025.
- "C++ to ASM linkage in GCC". OSDev Wiki. Retrieved 1 April 2025.
-Further reading
-Abrahams, David; Gurtovoy, Aleksey (2005). C++ Template Metaprogramming: Concepts, Tools, and Techniques from Boost and Beyond. Addison-Wesley. ISBN 0-321-22725-5.
-Alexandrescu, Andrei (2001). Modern C++ Design: Generic Programming and Design Patterns Applied. Addison-Wesley. ISBN 0-201-70431-5.
-Alexandrescu, Andrei; Sutter, Herb (2004). C++ Design and Coding Standards: Rules and Guidelines for Writing Programs. Addison-Wesley. ISBN 0-321-11358-6.
-Becker, Pete (2006). The C++ Standard Library Extensions : A Tutorial and Reference. Addison-Wesley. ISBN 0-321-41299-0.
-Brokken, Frank (2026) [Original year of publication: 1994]. C++ Annotations. ISBN 978-90-367-0470-0.
-Coplien, James O. (1994) [reprinted with corrections, original year of publication 1992]. Advanced C++: Programming Styles and Idioms. Addison-Wesley. ISBN 0-201-54855-0.
-Dewhurst, Stephen C. (2005). C++ Common Knowledge: Essential Intermediate Programming. Addison-Wesley. ISBN 0-321-32192-8.
-Information Technology Industry Council (15 October 2003). Programming languages – C++ (Second ed.). Geneva: ISO/IEC. 14882:2003(E).
-Josuttis, Nicolai M. (2012). The C++ Standard Library, A Tutorial and Reference (Second ed.). Addison-Wesley. ISBN 978-0-321-62321-8.
-Koenig, Andrew; Moo, Barbara E. (2000). Accelerated C++ – Practical Programming by Example. Addison-Wesley. ISBN 0-201-70353-X.
-Lippman, Stanley B.; Lajoie, Josée; Moo, Barbara E. (2011). C++ Primer (Fifth ed.). Addison-Wesley. ISBN 978-0-321-71411-4.
-Lippman, Stanley B. (1996). Inside the C++ Object Model. Addison-Wesley. ISBN 0-201-83454-5.
-Meyers, Scott (2005). Effective C++ (Third ed.). Addison-Wesley. ISBN 0-321-33487-6.
-Stroustrup, Bjarne (2013). The C++ Programming Language (Fourth ed.). Addison-Wesley. ISBN 978-0-321-56384-2.
-Stroustrup, Bjarne (1994). The Design and Evolution of C++. Addison-Wesley. ISBN 0-201-54330-3.
-Stroustrup, Bjarne (2014). Programming: Principles and Practice Using C++ (Second ed.). Addison-Wesley. ISBN 978-0-321-99278-9.
-Sutter, Herb (2001). More Exceptional C++: 40 New Engineering Puzzles, Programming Problems, and Solutions. Addison-Wesley. ISBN 0-201-70434-X.
-Sutter, Herb (2004). Exceptional C++ Style. Addison-Wesley. ISBN 0-201-76042-8.
-Vandevoorde, David; Josuttis, Nicolai M. (2003). C++ Templates: The complete Guide. Addison-Wesley. ISBN 0-201-73484-2.
-External links
-JTC1/SC22/WG21 – the ISO/IEC C++ Standard Working Group
-Standard C++ Foundation – a non-profit organization that promotes the use and understanding of standard C++. Bjarne Stroustrup is a director of the organization.
-C++ Keywords
-C++ Expressions
-C++ Operator Precedence
-C++ at Wikipedia's sister projects:
-Wikimedia Commons logo
-Media from Commons
-
-Quotations from Wikiquote
-Wikibooks logo
-Textbooks from Wikibooks
-Wikiversity logo
-Resources from Wikiversity
-vte
-C++
-vte
-Programming languages
-vte
-International Organization for Standardization (ISO) standards
-vte
-IEC standards
-Authority control databases Edit this at Wikidata
-Categories: C++Algol programming language familyC++ programming language familyClass-based programming languagesCross-platform softwareHigh-level programming languagesObject-oriented programming languagesProgramming languages created in 1983Programming languages with an ISO/IEC standardStatically typed programming languagesCompiled programming languages
-This page was last edited on 19 December 2026, at 08:40 (UTC). Page was rendered with Parsoid.
-Text is available under the Creative Commons Attribution-ShareAlike 4.0 License; additional terms may apply. By using this site, you agree to the Terms of Use and Privacy Policy. Wikipedia® is a registered trademark of the Wikimedia Foundation, Inc., a non-profit organization.
-Privacy policyAbout WikipediaDisclaimersContact WikipediaLegal & safety contactsCode of ConductDevelopersStatisticsCookie statementMobile view
-Wikimedia Foundation
-Powered by MediaWiki
-
-
-www.miau.com
+Ultimately, designing a sponge city changes more than how water moves beneath the pavement; it rewrites the quiet everyday relationship between urban citizens and the weather overhead. Instead of banishing rain immediately into dark underground tunnels, modern streets allow people to hear water cascade down copper chains into stone basins, watch sedges bend after an August cloudburst, walk beneath cooler street canopies fed by diverted curb runoff, and gather in sunlit plazas engineered to shelter the surrounding blocks when skies open wide. Blending classic civil engineering, living soil ecology, open digital telemetry, and steady neighborhood stewardship offers cities no single magic cure against extreme climate swings—yet piece by piece, block by block, it restores the quiet capacity of urban ground to absorb shock, heal local waterways, and stay livable for the decades ahead.
